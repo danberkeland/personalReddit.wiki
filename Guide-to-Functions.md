@@ -15,7 +15,7 @@
     - On expansion grabs comment time from Reddit and then calculates, based on current time, how old the post is.
 - Title of Reddit Post
     - onClick expands post to include full body.
-    - ![Full Post Wireframe](./WireFrame/RedditFullPost.png "Full Post Wireframe")
+    - ![](https://github.com/danberkeland/personalReddit/blob/main/WireFrame/RedditFullPost.png)
     - Back to List Button returns to previous listed view
 - Subreddit and Icon
     - onClick creates to post feed based on chosen subreddit
