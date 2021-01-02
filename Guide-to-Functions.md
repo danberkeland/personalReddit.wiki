@@ -11,7 +11,7 @@
 - Comment Count
     - Displays number of comments on post pulled from Reddit. 
     - onClick - expands and displays comments.
-    - ![Comment Expansion Wireframe](./WireFrame/RedditCommentExp.png "Comment Expansion Wireframe")
+    - ![](https://github.com/danberkeland/personalReddit/raw/main/WireFrame/RedditCommentExp.png)
     - On expansion grabs comment time from Reddit and then calculates, based on current time, how old the post is.
 - Title of Reddit Post
     - onClick expands post to include full body.
