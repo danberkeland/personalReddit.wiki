@@ -2,3 +2,11 @@ Welcome to the personalReddit wiki!
 
 [Introduction](https://github.com/danberkeland/personalReddit/wiki/Introduction)
 
+[The Basic Wireframe](https://github.com/danberkeland/personalReddit/wiki/The-Basic-Wireframe)
+
+[Guide to Functions](https://github.com/danberkeland/personalReddit/wiki/Guide-to-Functions)
+
+[Technology](https://github.com/danberkeland/personalReddit/wiki/Technology)
+
+[Setting up the environment](https://github.com/danberkeland/personalReddit/wiki/Setting-up-the-environment)
+
