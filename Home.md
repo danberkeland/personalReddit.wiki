@@ -14,3 +14,5 @@
 ## Some things I figured out along the way
 
 [Scroll To Top](https://github.com/danberkeland/personalReddit/wiki/Scroll-to-top)
+
+[react-html-parser](https://github.com/danberkeland/personalReddit/wiki/HTML-Parser)
