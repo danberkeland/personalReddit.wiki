@@ -1,4 +1,4 @@
-Welcome to the personalReddit wiki!
+## Welcome to the personalReddit wiki!
 
 [Introduction](https://github.com/danberkeland/personalReddit/wiki/Introduction)
 
@@ -9,4 +9,7 @@ Welcome to the personalReddit wiki!
 [Technology](https://github.com/danberkeland/personalReddit/wiki/Technology)
 
 [Setting up the environment](https://github.com/danberkeland/personalReddit/wiki/Setting-up-the-environment)
+
+
+## Some things I figured out along the way
 
