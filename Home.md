@@ -13,3 +13,4 @@
 
 ## Some things I figured out along the way
 
+[Scroll To Top](https://github.com/danberkeland/personalReddit/wiki/Scroll-to-top)
